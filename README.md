@@ -1,6 +1,6 @@
 # ets
 
-A new Flutter project.
+Untuk Demo Video Link : https://drive.google.com/file/d/1KAacKl6XrqFwGQWyEZF5ongI3VAFtLV6/view?usp=sharing
 
 ## Getting Started
 
